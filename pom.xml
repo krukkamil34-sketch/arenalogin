@@ -1,7 +1,7 @@
 <project xmlns="http://maven.apache.org/POM/4.0.0">
   <modelVersion>4.0.0</modelVersion>
   <groupId>pl.arenamc</groupId>
-  <artifactId>ArenaAuth-Velocity</artifactId>
+  <artifactId>ArenaAuth</artifactId>
   <version>1.0.0</version>
   <properties>
     <maven.compiler.release>21</maven.compiler.release>
@@ -12,15 +12,8 @@
   </repositories>
   <dependencies>
     <dependency>
-      <groupId>com.velocitypowered</groupId><artifactId>velocity-api</artifactId>
-      <version>3.4.0-SNAPSHOT</version><scope>provided</scope>
+      <groupId>io.papermc.paper</groupId><artifactId>paper-api</artifactId>
+      <version>1.21.1-R0.1-SNAPSHOT</version><scope>provided</scope>
     </dependency>
   </dependencies>
-  <build><plugins><plugin>
-    <groupId>org.apache.maven.plugins</groupId><artifactId>maven-compiler-plugin</artifactId>
-    <version>3.13.0</version>
-    <configuration><annotationProcessorPaths><path>
-      <groupId>com.velocitypowered</groupId><artifactId>velocity-api</artifactId><version>3.4.0-SNAPSHOT</version>
-    </path></annotationProcessorPaths></configuration>
-  </plugin></plugins></build>
 </project>
