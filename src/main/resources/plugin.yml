@@ -1,0 +1,14 @@
+name: ArenaAuth
+version: 1.0.0
+main: pl.arenamc.auth.ArenaAuth
+api-version: '1.21'
+softdepend: [FastLogin]
+commands:
+  register: { aliases: [reg], usage: /register <haslo> <haslo> }
+  login: { aliases: [l], usage: /login <haslo> }
+  pin: { usage: /pin <pin> }
+  changepassword: { aliases: [zmienhaslo], usage: /changepassword <stare> <nowe> }
+  auth: { usage: '/auth <reload|unregister|resetpin> [nick]', permission: arenaauth.manage }
+permissions:
+  arenaauth.admin: { description: Wymaga PIN-u po zalogowaniu, default: op }
+  arenaauth.manage: { description: Komendy /auth, default: op }

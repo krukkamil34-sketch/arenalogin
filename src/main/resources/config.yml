@@ -1,0 +1,41 @@
+prefix: "<#FF5500>&lᴀ<#FF7700>&lʀ<#FF9900>&lᴇ<#FFBB00>&lɴ<#FFDD00>&lᴀ<#FFEE00>&lᴍ<#FFFFFF>&lᴄ"
+separator: " &8» &r"
+
+# Automatyczne logowanie premium (tylko zweryfikowane konta, patrz README)
+premium-auto-login: true
+
+timeout-seconds: 60
+max-attempts: 3
+lockout-minutes: 5
+min-password-length: 6
+name-regex: "^[A-Za-z0-9_]{3,16}$"
+
+messages:
+  register: "&7Zarejestruj się: &e/register <hasło> <hasło>"
+  login: "&7Zaloguj się: &e/login <hasło>"
+  pin: "&7Podaj PIN administratora: &e/pin <pin>"
+  pin-set: "&7Ustaw PIN (4-8 cyfr): &e/pin <pin> <pin>"
+  premium-wait: "&7Weryfikacja konta premium..."
+  success: "&aZalogowano pomyślnie!"
+  premium: "&aZalogowano automatycznie &6(premium)&a!"
+  wrong-password: "&cBłędne hasło! Pozostałe próby: &f{left}"
+  wrong-pin: "&cBłędny PIN! Pozostałe próby: &f{left}"
+  mismatch: "&cPodane wartości nie są takie same!"
+  short-password: "&cHasło musi mieć co najmniej {min} znaków!"
+  bad-pin: "&cPIN musi mieć od 4 do 8 cyfr!"
+  changed: "&aHasło zostało zmienione."
+  blocked: "&cNajpierw się zaloguj!"
+  busy: "&7Chwila..."
+  timeout: "&cMinął czas na logowanie!"
+  locked: "&cZbyt wiele błędnych prób. Spróbuj później."
+  bad-name: "&cNiedozwolony nick!"
+  bad-case: "&cWejdź z nickiem: &f{name}"
+  online: "&cTen gracz jest już na serwerze!"
+
+titles:
+  main: "<#FF7700>&lARENAMC"
+  register: "&fUżyj &e/register"
+  login: "&fUżyj &e/login"
+  pin: "&fUżyj &e/pin"
+  success: "&aMiłej gry!"
+  bossbar: "&fPozostało &e{time}s &fna logowanie"
